@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://tranlechihai.com/"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/haitlc-jobs"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:haitlc.cnthongtin@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  Ho Chi Minh City, Vietnam
+  <a href="https://tranlechihai.com/"><img src="./assets/link-website.svg" width="32.4%" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/haitlc-jobs"><img src="./assets/link-linkedin.svg" width="32.4%" alt="LinkedIn"></a>
+  <a href="mailto:haitlc.cnthongtin@gmail.com"><img src="./assets/link-email.svg" width="32.4%" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -25,35 +24,16 @@
   <a href="https://tranlechihai.com/games/"><img src="./assets/work-arcade.svg" width="49%" alt="Flappy Hero and Cannon Unjam: arcade and puzzle games"></a>
 </p>
 
-## Skill map
+## Take a break
 
 <p align="center">
-  <img src="./assets/skill-map.svg" width="100%" alt="Skill map. AI Engineering: LLM inference, agent workflows, multilingual NLP, computer vision. Unity: gameplay systems, 2D/3D, game services, mobile release. Teaching: coding, robotics, project-based learning.">
+  <a href="https://tranlechihai.github.io/tranlechihai/"><img src="./assets/play.svg" width="100%" alt="Play a small puzzle: bring the bot to its friend"></a>
 </p>
 
 <details>
-<summary><b>One more thing: a tiny puzzle you can play here</b></summary>
+<summary><b>Skill map</b></summary>
 <br>
-
 <p align="center">
-  <img src="./assets/game/board-0.svg" width="100%" alt="Current puzzle board">
+  <a href="https://tranlechihai.com/#skill-core"><img src="./assets/skill-map.svg" width="100%" alt="Skill map. AI Engineering: LLM inference, agent workflows, multilingual NLP, computer vision. Unity: gameplay systems, 2D/3D, game services, mobile release. Teaching: coding, robotics, project-based learning."></a>
 </p>
-<p align="center">
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+left&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-left.svg" width="13.5%" alt="Move left"></a>
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+up&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-up.svg" width="13.5%" alt="Move up"></a>
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+down&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-down.svg" width="13.5%" alt="Move down"></a>
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+right&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-right.svg" width="13.5%" alt="Move right"></a>
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+solver&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-solver.svg" width="27.9%" alt="Let the solver move"></a>
-  <a href="https://github.com/tranlechihai/tranlechihai/issues/new?title=move%3A+reset&amp;body=Press+Create+to+play+this+move.+The+board+updates+in+about+a+minute."><img src="./assets/btn-reset.svg" width="12.8%" alt="Restart this level"></a>
-</p>
-
-<p><b>How to play:</b> pick a direction, then press <b>Create</b> on the page that opens. Refresh in about a minute to see the bot move.</p>
-
-<p><b>Recent moves:</b>
-<!-- LOG -->
-none yet
-<!-- /LOG -->
-</p>
-
-<p><a href="./game/play.py">See how it works</a></p>
 </details>
