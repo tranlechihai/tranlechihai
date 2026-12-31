@@ -1,147 +1,107 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bring the bot to its friend | Tran Le Chi Hai</title>
-<meta name="description" content="A small sliding puzzle by Tran Le Chi Hai.">
-<style>
-@font-face{font-family:M;font-weight:700;src:url(data:font/woff2;base64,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)format('woff2')}@font-face{font-family:M;font-weight:500;src:url(data:font/woff2;base64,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)format('woff2')}body,button,text{font-family:M,Manrope,"Segoe UI",sans-serif}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;color:#f4efe8;font-weight:500;background:radial-gradient(circle at 0 100%,#a8623c88,transparent 45%),radial-gradient(circle at 70% 40%,#5f4384,#432f5c 45%,#2b2135);background-attachment:fixed}
-header,main{max-width:1000px;margin:auto;padding:18px 20px}
-header{display:flex;justify-content:space-between;align-items:center}
-a{color:inherit;text-decoration:none}a:hover{color:#f3b48a}
-.home{display:flex;gap:12px;align-items:center;font-weight:700}
-.top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-h1{margin:0;font-size:clamp(38px,7vw,60px);line-height:1;letter-spacing:-.05em}
-#msg{margin:10px 0 0;font-size:19px;color:#f3b48a;font-weight:700;min-height:1.5em}
-.stats{display:flex;gap:28px}.stats b{display:block;font-size:32px;line-height:1.1}.stats span{color:#d8cbe4}
-#board{display:block;width:100%;margin:16px 0;touch-action:none}
-.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-button{font-weight:700;font-size:17px;color:#f4efe8;background:#2a2730;border:1.5px solid #6a6173;border-radius:12px;height:54px;padding:0 20px;cursor:pointer;transition:transform .12s,background .12s}
-button:hover{background:#3a3544}button:active{transform:translateY(2px)}button:disabled{opacity:.45;cursor:default}
-button:focus-visible,a:focus-visible{outline:3px solid #f3b48a;outline-offset:3px}
-.dir{width:68px;padding:0;color:#f3b48a}.dir svg{display:block;margin:auto}
-#next{background:#f3b48a;color:#262129;border-color:#f3b48a}
-.hint{text-align:center;color:#d8cbe4;font-size:16px}
-.bob{animation:bob 1.8s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}
-.eyes{transform-box:fill-box;transform-origin:center;animation:eyes 3.6s infinite}@keyframes eyes{0%,92%,100%{transform:none}96%{transform:scaleY(.1)}}
-.wave{transform-origin:17px -19px;animation:wave .7s ease-in-out infinite}@keyframes wave{50%{transform:rotate(22deg)}}
-#heart{transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
-.shake{animation:shake .25s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-[hidden]{display:none!important}
-#board{max-height:calc(100vh - 330px);min-height:240px}
-@media(max-width:600px){header,main{padding:12px 16px}.top{flex-wrap:nowrap;align-items:start}h1{font-size:36px}#msg{font-size:16px;margin-top:6px}.stats{gap:18px;text-align:right}.stats b{font-size:26px}.stats span{font-size:14px}
-#board{margin:8px 0 12px;max-height:calc(100svh - 325px)}.row{gap:8px}.dir{flex:1 1 20%;height:56px}#solve,#reset,#next{flex:1 1 auto;padding:0 14px;font-size:16px;height:48px}.hint{font-size:14px;margin:12px 0 0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-</head>
-<body>
-<header>
-  <a class="home" href="https://tranlechihai.com/" target="_blank" rel="noopener"><svg width="28" height="34" viewBox="0 0 28 34"><g transform="translate(0 0) scale(0.1977) translate(-442 -448)" fill="#f4efe8"><path fill="none" stroke="#f4efe8" stroke-width="14.5" stroke-miterlimit="10" d="M492 497V455H449V612.500H492V555L535 512V455H578V612.500H535V570"/><path d="M484.750 496.500h14.500l-14.500 15zM527.750 570.500h14.500v-15z"/></g></svg>Tran Le Chi Hai</a>
-  <a href="https://github.com/tranlechihai">GitHub</a>
-</header>
-<main>
-  <div class="top">
-    <div><h1 id="title">Level 1</h1><p id="msg" aria-live="polite"></p></div>
-    <div class="stats"><div><b id="moves">0</b><span>moves</span></div><div><b id="best">0</b><span>best</span></div></div>
-  </div>
-  <svg id="board" viewBox="0 0 692 372" role="img" aria-label="Puzzle board">
-    <defs><linearGradient id="wt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b698e2"/><stop offset="1" stop-color="#8d70bb"/></linearGradient></defs>
-    <rect id="base" x="4" y="36" width="684" height="334" rx="18" fill="#211a2c"/><rect id="tray" x="4" y="34" width="684" height="324" rx="18" fill="#332b47"/>
-    <g id="floor"></g>
-    <g id="friend"><g class="bob"><g class="wave"><path d="M17 -19q9 -4 9 -13" fill="none" stroke="#b493e0" stroke-width="7" stroke-linecap="round"/></g>
-<path d="M-17 -40l-3 -16q0 -4 4 -2l12 8zM17 -40l3 -16q0 -4 -4 -2l-12 8z" fill="#b493e0"/><path d="M-15 -46l-1 -7 6 4zM15 -46l1 -7 -6 4z" fill="#f0c4dc"/>
-<path d="M0 -52c15 0 22 11 22 26 0 17 -5 27 -22 27s-22 -10 -22 -27c0 -15 7 -26 22 -26z" fill="#c9b0f7"/><ellipse cx="0" cy="-9" rx="12" ry="9" fill="#efe4ff"/>
-<path d="M0 -15l5 3v6l-5 3 -5 -3v-6zM-5 -12l5 3 5 -3M0 -9v6" fill="none" stroke="#8c6cc0" stroke-width="1.400" stroke-linejoin="round"/>
-<g class="eyes"><circle cx="-8" cy="-32" r="4.200" fill="#2c2036"/><circle cx="8" cy="-32" r="4.200" fill="#2c2036"/><circle cx="-6.500" cy="-33.500" r="1.500" fill="#fff"/><circle cx="9.500" cy="-33.500" r="1.500" fill="#fff"/></g>
-<ellipse cx="-14" cy="-26" rx="3.500" ry="2.200" fill="#f0a9c8"/><ellipse cx="14" cy="-26" rx="3.500" ry="2.200" fill="#f0a9c8"/>
-<path d="M-4 -27q2 3 4 0q2 3 4 0" fill="none" stroke="#2c2036" stroke-width="1.700" stroke-linecap="round"/></g></g>
-    <g id="bot"><g id="shake"><ellipse rx="20" ry="7" fill="#150f1d" opacity=".5"/><g class="bob"><path d="M0 -54v-9" stroke="#c47a4c" stroke-width="3"/><circle class="glow" cx="0" cy="-66" r="4.500" fill="#fff0d6"/>
-<rect x="-13" y="-7" width="10" height="8" rx="4" fill="#b5673f"/><rect x="3" y="-7" width="10" height="8" rx="4" fill="#b5673f"/>
-<rect x="-22" y="-21" width="8" height="13" rx="4" fill="#e39a69"/><rect x="14" y="-21" width="8" height="13" rx="4" fill="#e39a69"/>
-<rect x="-16" y="-26" width="32" height="23" rx="10" fill="#f3b48a"/><rect x="-22" y="-54" width="44" height="33" rx="14" fill="#ffc9a3"/>
-<rect x="-17" y="-48" width="34" height="21" rx="9" fill="#2c2036"/><g class="eyes" fill="#ffe3c8"><rect x="-10" y="-43" width="5" height="8" rx="2.500"/><rect x="5" y="-43" width="5" height="8" rx="2.500"/></g>
-<path d="M-3 -34q3 3 6 0" fill="none" stroke="#ffe3c8" stroke-width="1.800" stroke-linecap="round"/>
-<path d="M-2 -10v-8h-3v9h3zM2 -19v8h3v-9h-3zM-2 -12l4 -5" fill="none" stroke="#6b3a20" stroke-width="1.300"/></g></g></g>
-    <g id="heartpos"><path id="heart" d="M0 10C-16 0-13 -13 -5 -12 -2 -12 0 -9 0 -7 0 -9 2 -12 5 -12 13 -13 16 0 0 10z" fill="#ff9fb8" style="transform:scale(0)"/></g>
-  </svg>
-  <div class="row">
-    <button class="dir" data-d="left" aria-label="Left"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13H4m8-8l-8 8 8 8"/></svg></button>
-    <button class="dir" data-d="up" aria-label="Up"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 22V4m-8 8l8-8 8 8"/></svg></button>
-    <button class="dir" data-d="down" aria-label="Down"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4v18m-8-8l8 8 8-8"/></svg></button>
-    <button class="dir" data-d="right" aria-label="Right"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h18m-8-8l8 8-8 8"/></svg></button>
-    <button id="solve">Let the solver move</button>
-    <button id="reset">Restart</button>
-    <button id="next" hidden>Next level</button>
-  </div>
-  <p class="hint">Use the arrow keys, swipe, or the buttons. The bot slides until something stops it.</p>
-</main>
-<script>
-let COLS=10,ROWS=6;
-const phone=matchMedia('(max-width:600px) and (orientation:portrait)');
-const W=66,H=50,OX=16,OY=46,D={left:[-1,0],up:[0,-1],down:[0,1],right:[1,0]};
-const $=id=>document.getElementById(id),key=c=>c[0]+','+c[1],same=(a,b)=>a[0]===b[0]&&a[1]===b[1];
-let S,busy=false,won=false;
-
-function rng(seed){return()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-function slide(p,d,L){let [x,y]=p;while(!same([x,y],L.goal)){const n=[x+d[0],y+d[1]];if(n[0]<0||n[0]>=COLS||n[1]<0||n[1]>=ROWS||L.walls.has(key(n)))break;[x,y]=n}return[x,y]}
-// Breadth-first search: the shortest list of moves from a tile to the friend.
-function solve(from,L){const q=[[from,[]]],seen=new Set([key(from)]);for(let i=0;i<q.length;i++){const[c,p]=q[i];if(same(c,L.goal))return p;for(const n in D){const t=slide(c,D[n],L);if(!seen.has(key(t))){seen.add(key(t));q.push([t,[...p,n]])}}}return null}
-function noDeadEnds(L){const q=[L.start],seen=new Set([key(L.start)]);for(let i=0;i<q.length;i++){if(!solve(q[i],L))return false;for(const n in D){const t=slide(q[i],D[n],L);if(!seen.has(key(t))){seen.add(key(t));q.push(t)}}}return true}
-function makeLevel(n){
-  COLS=10;ROWS=6;
-  const r=rng(n*7919),want=Math.min(3+Math.floor(n/2),8);
-  for(;;){
-    const cells=[];for(let i=0;i<COLS;i++)for(let j=0;j<ROWS;j++)cells.push([i,j]);
-    for(let i=cells.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[cells[i],cells[j]]=[cells[j],cells[i]]}
-    const L={start:cells[0],goal:cells[1],walls:new Set(cells.slice(2,13+Math.floor(r()*6)).map(key))};
-    const p=solve(L.start,L);if(p&&p.length===want&&noDeadEnds(L)){L.best=want;return L}
-  }
-}
-// Phones get the same map turned on its side, so tiles stay big enough to see.
-function turn(L){const f=c=>[c[1],c[0]];L.start=f(L.start);L.goal=f(L.goal);L.walls=new Set([...L.walls].map(k=>k.split(',').reverse().join()));COLS=6;ROWS=10}
-function frame(){const w=COLS*W+32,h=ROWS*H+72;$('board').setAttribute('viewBox',`0 0 ${w} ${h}`);$('base').setAttribute('width',w-8);$('base').setAttribute('height',h-38);$('tray').setAttribute('width',w-8);$('tray').setAttribute('height',h-48)}
-const spot=c=>[OX+c[0]*W+W/2,OY+c[1]*H+H*.74];
-const put=(el,x,y)=>el.style.transform=`translate(${x}px,${y}px)`;
-function load(n){
-  const L=makeLevel(n);if(phone.matches)turn(L);frame();S={n,L,pos:L.start,moves:0};won=busy=false;
-  try{localStorage.setItem('puzzle-level',n)}catch{}
-  let f='',w='';
-  for(let j=0;j<ROWS;j++)for(let i=0;i<COLS;i++){const x=OX+i*W,y=OY+j*H;
-    f+=`<rect x="${x+1.5}" y="${y+1.5}" width="${W-3}" height="${H-3}" rx="8" fill="${(i+j)%2?'#40375a':'#483e64'}"/>`;
-    if(L.walls.has(i+','+j))w+=`<rect x="${x+3}" y="${y-6}" width="${W-6}" height="${H+3}" rx="9" fill="#5e4784"/><rect x="${x+3}" y="${y-12}" width="${W-6}" height="${H-6}" rx="9" fill="url(#wt)"/><path d="M${x+13} ${y-6}h${W-34}" stroke="#d9c6f5" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>`}
-  const[gx,gy]=spot(L.goal);
-  $('floor').innerHTML=f+`<ellipse cx="${gx}" cy="${gy}" rx="27" ry="12" fill="#c9b0f7" fill-opacity=".25" stroke="#c9b0f7" stroke-width="2"/>`+w;
-  $('friend').style.transition=$('bot').style.transition='none';
-  put($('friend'),gx,gy);put($('bot'),...spot(L.start));put($('heartpos'),gx,gy-80);$('heart').style.transform='scale(0)';
-  $('title').textContent='Level '+n;$('best').textContent=L.best;$('moves').textContent=0;
-  say('Bring the bot to its friend');controls();
-}
-function say(t){$('msg').textContent=t}
-function controls(){document.querySelectorAll('.dir,#solve').forEach(b=>b.disabled=won);$('next').hidden=!won}
-function move(name){
-  if(busy||won)return;
-  const to=slide(S.pos,D[name],S.L);
-  if(same(to,S.pos)){const e=$('shake');e.classList.remove('shake');void e.getBoundingClientRect();e.classList.add('shake');return}
-  const dist=Math.abs(to[0]-S.pos[0])+Math.abs(to[1]-S.pos[1]),ms=140+dist*55,dx=to[0]-S.pos[0];
-  busy=true;S.pos=to;$('moves').textContent=++S.moves;
-  let[x,y]=spot(to);won=same(to,S.L.goal);
-  $('bot').style.transition=`transform ${ms}ms cubic-bezier(.45,0,.3,1)`;
-  if(won){const side=dx>=0?-1:1;$('friend').style.transition=`transform ${ms}ms ease-out`;put($('friend'),x-side*18,y);x+=side*20}
-  put($('bot'),x,y);
-  setTimeout(()=>{busy=false;if(!won)return;$('heart').style.transform='scale(1.3)';say(S.moves===S.L.best?'Together again, in the fewest moves!':`Together again in ${S.moves} moves!`);controls();$('next').focus()},ms);
-}
-document.querySelectorAll('.dir').forEach(b=>b.onclick=()=>move(b.dataset.d));
-$('solve').onclick=()=>{if(!busy&&!won)move(solve(S.pos,S.L)[0])};
-$('reset').onclick=()=>load(S.n);$('next').onclick=()=>load(S.n+1);
-addEventListener('keydown',e=>{const n={ArrowLeft:'left',ArrowUp:'up',ArrowDown:'down',ArrowRight:'right'}[e.key];if(n&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();move(n)}});
-let t0;$('board').onpointerdown=e=>t0=[e.clientX,e.clientY];
-addEventListener('pointerup',e=>{if(!t0)return;const x=e.clientX-t0[0],y=e.clientY-t0[1];t0=null;if(Math.max(Math.abs(x),Math.abs(y))>24)move(Math.abs(x)>Math.abs(y)?x>0?'right':'left':y>0?'down':'up')});
-let first=1;try{first=Math.max(1,parseInt(localStorage.getItem('puzzle-level'))||1)}catch{}
-load(first);
-phone.addEventListener('change',()=>load(S.n));
-</script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Bring the bot to its friend | Tran Le Chi Hai</title>
+    <meta name="description" content="A small sliding puzzle by Tran Le Chi Hai.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <a class="home" href="https://tranlechihai.com/" target="_blank" rel="noopener"><svg width="28" height="34" viewBox="0 0 28 34">
+          <g transform="translate(0 0) scale(0.1977) translate(-442 -448)" fill="#f4efe8">
+            <path fill="none" stroke="#f4efe8" stroke-width="14.5" stroke-miterlimit="10" d="M492 497V455H449V612.500H492V555L535 512V455H578V612.500H535V570"/>
+            <path d="M484.750 496.500h14.500l-14.500 15zM527.750 570.500h14.500v-15z"/>
+          </g></svg>Tran Le Chi Hai</a>
+      <a href="https://github.com/tranlechihai">GitHub</a>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <h1 id="title">Level 1</h1>
+          <p id="msg" aria-live="polite"></p>
+        </div>
+        <div class="stats">
+          <div><b id="moves">0</b><span>moves</span>
+          </div>
+          <div><b id="best">0</b><span>best</span>
+          </div>
+        </div>
+      </div>
+      <svg id="board" viewBox="0 0 692 372" role="img" aria-label="Puzzle board">
+        <defs>
+          <linearGradient id="wt" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#b698e2"/>
+            <stop offset="1" stop-color="#8d70bb"/>
+          </linearGradient>
+        </defs>
+        <rect id="base" x="4" y="36" width="684" height="334" rx="18" fill="#211a2c"/>
+        <rect id="tray" x="4" y="34" width="684" height="324" rx="18" fill="#332b47"/>
+        <g id="floor">
+        </g>
+        <g id="friend">
+          <g class="bob">
+            <g class="wave">
+              <path d="M17 -19q9 -4 9 -13" fill="none" stroke="#b493e0" stroke-width="7" stroke-linecap="round"/>
+            </g>
+            <path d="M-17 -40l-3 -16q0 -4 4 -2l12 8zM17 -40l3 -16q0 -4 -4 -2l-12 8z" fill="#b493e0"/>
+            <path d="M-15 -46l-1 -7 6 4zM15 -46l1 -7 -6 4z" fill="#f0c4dc"/>
+            <path d="M0 -52c15 0 22 11 22 26 0 17 -5 27 -22 27s-22 -10 -22 -27c0 -15 7 -26 22 -26z" fill="#c9b0f7"/>
+            <ellipse cx="0" cy="-9" rx="12" ry="9" fill="#efe4ff"/>
+            <path d="M0 -15l5 3v6l-5 3 -5 -3v-6zM-5 -12l5 3 5 -3M0 -9v6" fill="none" stroke="#8c6cc0" stroke-width="1.400" stroke-linejoin="round"/>
+            <g class="eyes">
+              <circle cx="-8" cy="-32" r="4.200" fill="#2c2036"/>
+              <circle cx="8" cy="-32" r="4.200" fill="#2c2036"/>
+              <circle cx="-6.500" cy="-33.500" r="1.500" fill="#fff"/>
+              <circle cx="9.500" cy="-33.500" r="1.500" fill="#fff"/>
+            </g>
+            <ellipse cx="-14" cy="-26" rx="3.500" ry="2.200" fill="#f0a9c8"/>
+            <ellipse cx="14" cy="-26" rx="3.500" ry="2.200" fill="#f0a9c8"/>
+            <path d="M-4 -27q2 3 4 0q2 3 4 0" fill="none" stroke="#2c2036" stroke-width="1.700" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g id="bot">
+          <g id="shake">
+            <ellipse rx="20" ry="7" fill="#150f1d" opacity=".5"/>
+            <g class="bob">
+              <path d="M0 -54v-9" stroke="#c47a4c" stroke-width="3"/>
+              <circle class="glow" cx="0" cy="-66" r="4.500" fill="#fff0d6"/>
+              <rect x="-13" y="-7" width="10" height="8" rx="4" fill="#b5673f"/>
+              <rect x="3" y="-7" width="10" height="8" rx="4" fill="#b5673f"/>
+              <rect x="-22" y="-21" width="8" height="13" rx="4" fill="#e39a69"/>
+              <rect x="14" y="-21" width="8" height="13" rx="4" fill="#e39a69"/>
+              <rect x="-16" y="-26" width="32" height="23" rx="10" fill="#f3b48a"/>
+              <rect x="-22" y="-54" width="44" height="33" rx="14" fill="#ffc9a3"/>
+              <rect x="-17" y="-48" width="34" height="21" rx="9" fill="#2c2036"/>
+              <g class="eyes" fill="#ffe3c8">
+                <rect x="-10" y="-43" width="5" height="8" rx="2.500"/>
+                <rect x="5" y="-43" width="5" height="8" rx="2.500"/>
+              </g>
+              <path d="M-3 -34q3 3 6 0" fill="none" stroke="#ffe3c8" stroke-width="1.800" stroke-linecap="round"/>
+              <path d="M-2 -10v-8h-3v9h3zM2 -19v8h3v-9h-3zM-2 -12l4 -5" fill="none" stroke="#6b3a20" stroke-width="1.300"/>
+            </g>
+          </g>
+        </g>
+        <g id="heartpos">
+          <path id="heart" d="M0 10C-16 0-13 -13 -5 -12 -2 -12 0 -9 0 -7 0 -9 2 -12 5 -12 13 -13 16 0 0 10z" fill="#ff9fb8" style="transform:scale(0)"/>
+        </g>
+      </svg>
+      <div class="row">
+        <button class="dir" data-d="left" aria-label="Left"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 13H4m8-8l-8 8 8 8"/></svg></button>
+        <button class="dir" data-d="up" aria-label="Up"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 22V4m-8 8l8-8 8 8"/></svg></button>
+        <button class="dir" data-d="down" aria-label="Down"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 4v18m-8-8l8 8 8-8"/></svg></button>
+        <button class="dir" data-d="right" aria-label="Right"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 13h18m-8-8l8 8-8 8"/></svg></button>
+        <button id="solve">Let the solver move</button>
+        <button id="reset">Restart</button>
+        <button id="next" hidden>Next level</button>
+      </div>
+      <p class="hint">Use the arrow keys, swipe, or the buttons. The bot slides until something stops it.</p>
+    </main>
+    <script src="js/game.js"></script>
+  </body>
 </html>
